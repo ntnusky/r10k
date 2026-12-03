@@ -56,7 +56,9 @@ mod 'puppet/rabbitmq', "14.4.1" # 20.06.2025
 mod 'puppet/selinux', '3.2.0'
 mod 'puppet/systemd', '8.2.0' # 19.04.2025
 mod 'puppet/unattended_upgrades', "9.1.0" # 27.11.2025
-mod 'puppet/zabbix', "11.1.0" # 17.09.2026
+mod 'puppet/zabbix', # 02.12.2026
+  :git => 'https://github.com/voxpupuli/puppet-zabbix.git',
+  :commit => '9532e693327714a005c9fb6aaaa3370a50080a87'
 mod 'saz/locales', '4.1.0' # 05.02.2025
 mod 'saz/memcached', "10.0.1" # 10.03.2025
 mod 'saz/ssh', "10.2.0" # 26.05.2023
