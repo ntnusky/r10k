@@ -73,7 +73,7 @@ mod 'role',
   :tag => 'v1.17.0'
 mod 'profile',
   :git => 'https://github.com/ntnusky/profile.git',
-  :branch => 'commoncache'
+  :tag => 'v1.31.11'
 mod 'ntnuopenstack',
   :git => 'https://github.com/ntnusky/ntnuopenstack.git',
   :tag => 'vG.1.1'
