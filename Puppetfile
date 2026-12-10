@@ -60,7 +60,7 @@ mod 'puppet/zabbix', # 02.12.2026
   :git => 'https://github.com/voxpupuli/puppet-zabbix.git',
   :commit => '9532e693327714a005c9fb6aaaa3370a50080a87'
 mod 'saz/locales', '4.1.0' # 05.02.2025
-mod 'saz/memcached', "10.0.1" # 10.03.2025
+mod 'saz/memcached', "11.0.0" # 21.10.2025
 mod 'saz/ssh', "10.2.0" # 26.05.2023
 mod 'saz/sudo', '10.0.1' # 03.10.2026
 mod 'saz/timezone', '6.0.0'
