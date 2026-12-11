@@ -75,13 +75,13 @@ mod 'zehweh/netplan', '2.0.0'
 # Our roles and profiles
 mod 'role',
   :git => 'https://github.com/ntnusky/role.git',
-  :tag => 'v1.17.0'
+  :tag => 'v1.18.0'
 mod 'profile',
   :git => 'https://github.com/ntnusky/profile.git',
   :branch => 'resolute'
 mod 'ntnuopenstack',
   :git => 'https://github.com/ntnusky/ntnuopenstack.git',
-  :tag => 'vG.1.1'
+  :tag => 'vG.2.0'
 
 # Misc modules from git.
 mod 'hpacucli',
