@@ -67,7 +67,7 @@ mod 'saz/timezone', '6.0.0'
 mod 'stm/debconf', '3.2.0'
 mod 'sgnl05/sssd', "0.3.1"
 mod 'theforeman/dns', '11.1.0' # 09.05.2025
-mod 'theforeman/puppet', '22.1.0' # 27.01.2026
+mod 'theforeman/puppet', '23.1.0' # 03.11.2026
 mod 'theforeman/tftp', '11.0.0' # 09.11.2026
 mod 'treydock/yum_cron', "5.1.0"
 mod 'zehweh/netplan', '2.0.0'
