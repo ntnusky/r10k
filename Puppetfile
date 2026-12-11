@@ -95,7 +95,7 @@ mod 'rrd',
   :commit => 'f0d6be1f932d4b9c3db2da4ba21930519875ed06'
 mod 'shiftleader',
   :git => 'https://github.com/shiftleader2/puppet-shiftleader',
-  :tag => 'v1.1.0'
+  :branch => 'resolute'
 mod 'srvadmin',
   :git => 'https://github.com/ntnusky/puppet-srvadmin.git',
   :branch => 'noble'
