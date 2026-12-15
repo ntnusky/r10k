@@ -75,10 +75,10 @@ mod 'role',
   :tag => 'v1.17.0'
 mod 'profile',
   :git => 'https://github.com/ntnusky/profile.git',
-  :branch => 'quorumqueues'
+  :tag => 'v1.33.0'
 mod 'ntnuopenstack',
   :git => 'https://github.com/ntnusky/ntnuopenstack.git',
-  :branch => 'quorumqueues'
+  :tag => 'vG.3.0'
 
 # Misc modules from git.
 mod 'hpacucli',
