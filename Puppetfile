@@ -75,7 +75,7 @@ mod 'role',
   :tag => 'v1.18.0'
 mod 'profile',
   :git => 'https://github.com/ntnusky/profile.git',
-  :branch => 'aptfix'
+  :tag => 'v1.33.1'
 mod 'ntnuopenstack',
   :git => 'https://github.com/ntnusky/ntnuopenstack.git',
   :tag => 'vG.3.0'
